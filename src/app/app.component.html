@@ -1,0 +1,494 @@
+<!-- ======= Mobile nav toggle button ======= -->
+<button class="mobile-nav-toggle" (click)="toggleMobileNav()" [class.bi-x]="mobileNavActive" aria-label="Toggle menu">
+  <i class="bi" [class.bi-list]="!mobileNavActive" [class.bi-x]="mobileNavActive"></i>
+</button>
+
+<!-- ======= Header ======= -->
+<header id="header" [class.header-mobile-active]="mobileNavActive">
+  <div class="header-content">
+
+    <div class="profile">
+      <div class="profile-img-wrapper">
+        <img src="assets/img/profile_img.png" alt="Soumyaranjan Narendra" class="profile-img">
+      </div>
+      <h2 class="profile-name">Soumyaranjan Narendra</h2>
+      <p class="profile-title">Senior Angular Developer</p>
+      
+      <div class="social-links">
+        <a href="#" class="social-link" aria-label="Twitter"><i class="bx bxl-twitter"></i></a>
+        <a href="#" class="social-link" aria-label="Facebook"><i class="bx bxl-facebook"></i></a>
+        <a href="https://www.instagram.com/soumya_ranjan_narendra/" class="social-link" aria-label="Instagram"><i class="bx bxl-instagram"></i></a>
+        <a href="#" class="social-link" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+        <a href="#" class="social-link" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+      </div>
+    </div>
+
+    <nav class="nav-menu">
+      <ul>
+        <li><a href="#hero" (click)="closeMobileNav()" [class.active]="activeSection === 'hero'"><i class="bx bx-home"></i> <span>Home</span></a></li>
+        <li><a href="#about" (click)="closeMobileNav()" [class.active]="activeSection === 'about'"><i class="bx bx-user"></i> <span>About</span></a></li>
+        <li><a href="#skills" (click)="closeMobileNav()" [class.active]="activeSection === 'skills'"><i class="bx bx-code-alt"></i> <span>Skills</span></a></li>
+        <li><a href="#experience" (click)="closeMobileNav()" [class.active]="activeSection === 'experience'"><i class="bx bx-briefcase"></i> <span>Experience</span></a></li>
+        <li><a href="#projects" (click)="closeMobileNav()" [class.active]="activeSection === 'projects'"><i class="bx bx-grid-alt"></i> <span>Projects</span></a></li>
+        <li><a href="#contact" (click)="closeMobileNav()" [class.active]="activeSection === 'contact'"><i class="bx bx-envelope"></i> <span>Contact</span></a></li>
+      </ul>
+    </nav>
+
+    <div class="header-footer">
+      <p class="copyright">&copy; 2024 All Rights Reserved</p>
+    </div>
+  </div>
+</header><!-- End Header -->
+
+<!-- ======= Main Content ======= -->
+<main id="main">
+
+  <!-- ======= Hero Section ======= -->
+  <section id="hero" class="hero">
+    <div class="hero-background">
+      <div class="overlay"></div>
+      <img src="assets/img/profile_img.png" alt="Background" class="bg-image">
+    </div>
+    <div class="container">
+      <div class="hero-content" data-aos="fade-up">
+        <span class="greeting">👋 Hello, I'm</span>
+        <h1 class="name">Soumyaranjan Narendra</h1>
+        <div class="title-wrapper">
+          <span class="static-text">I'm a</span>
+          <span class="dynamic-text">Senior Angular Developer</span>
+        </div>
+        <p class="description">
+          With 6.5+ years of experience crafting scalable, high-performance web applications. 
+          Specialized in Angular, TypeScript, and modern web technologies.
+        </p>
+        <div class="cta-buttons">
+          <a href="#contact" class="btn btn-primary">Hire Me</a>
+          <a href="#projects" class="btn btn-outline">View Projects</a>
+          <a href="#" class="btn btn-icon" aria-label="Download Resume"><i class="bx bxs-file-pdf"></i></a>
+        </div>
+        <div class="stats">
+          <div class="stat-item">
+            <span class="stat-value">6.5+</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">65+</span>
+            <span class="stat-label">Projects Completed</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">45+</span>
+            <span class="stat-label">Happy Clients</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <a href="#about" class="scroll-link">
+        <span class="mouse">
+          <span class="wheel"></span>
+        </span>
+        <span class="text">Scroll Down</span>
+      </a>
+    </div>
+  </section><!-- End Hero Section -->
+
+  <!-- ======= About Section ======= -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle">Get To Know Me</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+
+      <div class="about-content">
+        <div class="about-image" data-aos="fade-right">
+          <div class="image-wrapper">
+            <img src="assets/img/20231019_140125.jpg" alt="Soumyaranjan Narendra">
+            <div class="experience-badge">
+              <span class="years">6.5+</span>
+              <span class="text">Years of Experience</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-text" data-aos="fade-left">
+          <h3>Senior Angular Developer & UI/UX Specialist</h3>
+          <p class="lead">
+            I transform complex requirements into seamless, responsive web applications with modern Angular practices.
+          </p>
+          
+          <div class="info-grid">
+            <div class="info-item">
+              <i class="bx bx-calendar"></i>
+              <div>
+                <strong>Birthday:</strong>
+                <span>1 July 1996</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="bx bx-map"></i>
+              <div>
+                <strong>Location:</strong>
+                <span>Bengaluru, India</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="bx bx-envelope"></i>
+              <div>
+                <strong>Email:</strong>
+                <span>soumya.narendra&#64;gmail.com</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="bx bx-phone"></i>
+              <div>
+                <strong>Phone:</strong>
+                <span>+91 70086 78719</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="bx bx-briefcase"></i>
+              <div>
+                <strong>Freelance:</strong>
+                <span class="available">Available</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="bx bx-code"></i>
+              <div>
+                <strong>Degree:</strong>
+                <span>MCA</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="description">
+            As a seasoned Angular developer, I've led numerous enterprise-level projects from conception to deployment. 
+            Expert in Angular (2+), TypeScript, RxJS, NgRx, and modern web technologies. Passionate about clean code, 
+            responsive design, and creating intuitive user interfaces that drive business growth.
+          </p>
+
+          <div class="about-buttons">
+            <a href="#contact" class="btn btn-primary">Let's Talk</a>
+            <a href="#" class="btn btn-outline">Download CV</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section><!-- End About Section -->
+
+  <!-- ======= Skills Section ======= -->
+  <section id="skills" class="skills">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle">What I Bring To The Table</span>
+        <h2 class="section-title">My Expertise</h2>
+      </div>
+
+      <div class="skills-content">
+        <div class="skills-text" data-aos="fade-right">
+          <h3>Crafting Digital Excellence Through Code</h3>
+          <p>
+            With over 6.5 years of hands-on experience in web development, I've mastered the art of building 
+            robust, scalable applications. My expertise spans the entire Angular ecosystem and beyond.
+          </p>
+          
+          <div class="highlights">
+            <div class="highlight-item">
+              <i class="bx bx-check-shield"></i>
+              <span>Enterprise-grade Angular applications</span>
+            </div>
+            <div class="highlight-item">
+              <i class="bx bx-check-shield"></i>
+              <span>State management with NgRx/Akita</span>
+            </div>
+            <div class="highlight-item">
+              <i class="bx bx-check-shield"></i>
+              <span>Reactive programming with RxJS</span>
+            </div>
+            <div class="highlight-item">
+              <i class="bx bx-check-shield"></i>
+              <span>Performance optimization & best practices</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-grid" data-aos="fade-left">
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i class="bx bxl-angular"></i>
+            </div>
+            <h4>Angular 2+</h4>
+            <div class="progress-bar">
+              <div class="progress" style="width: 95%"></div>
+            </div>
+            <span class="percentage">95%</span>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i class="bx bxl-typescript"></i>
+            </div>
+            <h4>TypeScript</h4>
+            <div class="progress-bar">
+              <div class="progress" style="width: 95%"></div>
+            </div>
+            <span class="percentage">95%</span>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i class="bx bxl-javascript"></i>
+            </div>
+            <h4>JavaScript/ES6+</h4>
+            <div class="progress-bar">
+              <div class="progress" style="width: 90%"></div>
+            </div>
+            <span class="percentage">90%</span>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i class="bx bxl-react"></i>
+            </div>
+            <h4>RxJS/NgRx</h4>
+            <div class="progress-bar">
+              <div class="progress" style="width: 90%"></div>
+            </div>
+            <span class="percentage">90%</span>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i class="bx bxl-html5"></i>
+            </div>
+            <h4>HTML5/CSS3</h4>
+            <div class="progress-bar">
+              <div class="progress" style="width: 95%"></div>
+            </div>
+            <span class="percentage">95%</span>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i class="bx bxl-sass"></i>
+            </div>
+            <h4>SCSS/SASS</h4>
+            <div class="progress-bar">
+              <div class="progress" style="width: 90%"></div>
+            </div>
+            <span class="percentage">90%</span>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i class="bx bxl-nodejs"></i>
+            </div>
+            <h4>Node.js/Express</h4>
+            <div class="progress-bar">
+              <div class="progress" style="width: 75%"></div>
+            </div>
+            <span class="percentage">75%</span>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i class="bx bx-devices"></i>
+            </div>
+            <h4>Responsive Design</h4>
+            <div class="progress-bar">
+              <div class="progress" style="width: 95%"></div>
+            </div>
+            <span class="percentage">95%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section><!-- End Skills Section -->
+
+  <!-- ======= Experience Section ======= -->
+  <section id="experience" class="experience">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle">My Professional Journey</span>
+        <h2 class="section-title">Work Experience</h2>
+      </div>
+
+      <div class="timeline" data-aos="fade-up">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2021 - Present</div>
+          <div class="timeline-content">
+            <h3>Senior Angular Developer</h3>
+            <h4>Tech Mahindra · Bengaluru</h4>
+            <ul>
+              <li>Lead Angular development for 3 major enterprise projects serving 50k+ users</li>
+              <li>Implemented NgRx state management reducing application complexity by 40%</li>
+              <li>Mentored 5 junior developers, conducting code reviews and technical training</li>
+              <li>Optimized application performance achieving 95+ Lighthouse scores</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2019 - 2021</div>
+          <div class="timeline-content">
+            <h3>Angular Developer</h3>
+            <h4>Infosys · Bengaluru</h4>
+            <ul>
+              <li>Developed responsive web applications using Angular 8+ and TypeScript</li>
+              <li>Created reusable component libraries reducing development time by 30%</li>
+              <li>Integrated RESTful APIs and implemented real-time features using WebSockets</li>
+              <li>Collaborated with UX team to implement pixel-perfect designs</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2017 - 2019</div>
+          <div class="timeline-content">
+            <h3>Junior Web Developer</h3>
+            <h4>Wipro · Bengaluru</h4>
+            <ul>
+              <li>Developed and maintained client websites using HTML, CSS, JavaScript</li>
+              <li>Transitioned legacy jQuery applications to modern Angular frameworks</li>
+              <li>Ensured cross-browser compatibility and responsive design implementation</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section><!-- End Experience Section -->
+
+  <!-- ======= Projects Section ======= -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle">My Recent Work</span>
+        <h2 class="section-title">Featured Projects</h2>
+      </div>
+
+      <div class="projects-filter" data-aos="fade-up">
+        <button [class.active]="activeFilter === 'all'" (click)="filterProjects('all')">All</button>
+        <button [class.active]="activeFilter === 'angular'" (click)="filterProjects('angular')">Angular</button>
+        <button [class.active]="activeFilter === 'fullstack'" (click)="filterProjects('fullstack')">Full Stack</button>
+        <button [class.active]="activeFilter === 'uiux'" (click)="filterProjects('uiux')">UI/UX</button>
+      </div>
+
+      <div class="projects-grid" data-aos="fade-up" data-aos-delay="100">
+        <div class="project-card" *ngFor="let project of filteredProjects">
+          <div class="project-image">
+            <img [src]="project.image" [alt]="project.title">
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="#" class="project-link" aria-label="View Project"><i class="bx bx-link-external"></i></a>
+                <a href="#" class="project-link" aria-label="GitHub Repository"><i class="bx bxl-github"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>{{project.title}}</h3>
+            <p>{{project.description}}</p>
+            <div class="project-tech">
+              <span *ngFor="let tech of project.technologies">{{tech}}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="projects-cta" data-aos="fade-up">
+        <a href="#" class="btn btn-outline">View All Projects</a>
+      </div>
+    </div>
+  </section><!-- End Projects Section -->
+
+  <!-- ======= Contact Section ======= -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle">Get In Touch</span>
+        <h2 class="section-title">Let's Work Together</h2>
+      </div>
+
+      <div class="contact-content">
+        <div class="contact-info" data-aos="fade-right">
+          <h3>Have a Project in Mind?</h3>
+          <p>
+            I'm always excited to take on new challenges and collaborate with innovative teams. 
+            Whether you need a complete web solution or just want to discuss ideas, I'm here to help.
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="icon">
+                <i class="bx bx-map"></i>
+              </div>
+              <div>
+                <h4>Location</h4>
+                <p>Bengaluru, Karnataka, India</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="icon">
+                <i class="bx bx-envelope"></i>
+              </div>
+              <div>
+                <h4>Email</h4>
+                <p>soumya.narendra&#64;gmail.com</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="icon">
+                <i class="bx bx-phone"></i>
+              </div>
+              <div>
+                <h4>Phone</h4>
+                <p>+91 70086 78719</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter"><i class="bx bxl-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="bx bxl-instagram"></i></a>
+          </div>
+        </div>
+
+        <div class="contact-form" data-aos="fade-left">
+          <form (ngSubmit)="onSubmit(contactForm)" #contactForm="ngForm">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" ngModel required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" ngModel required>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" ngModel required>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" ngModel required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section><!-- End Contact Section -->
+
+</main><!-- End #main -->
+
+<router-outlet></router-outlet>
