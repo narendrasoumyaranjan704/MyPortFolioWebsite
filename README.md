@@ -30,4 +30,5 @@ To get more help on the Angular CLI use `ng help` or go check out the [Angular C
  ng b --output-path docs --base-href /MyPortFolio/
 
  # my live url
- https://soumyaranjan704.github.io/MyPortFolio/
+
+ https://narendrasoumyaranjan704.github.io/MyPortfolio/
